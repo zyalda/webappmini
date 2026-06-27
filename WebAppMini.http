@@ -1,0 +1,6 @@
+@WebAppMini_HostAddress = https://localhost:8000
+
+GET {{WebAppMini_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
